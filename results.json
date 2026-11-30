@@ -1,0 +1,23 @@
+{
+  "single": {
+    "mean_ms": 18.96,
+    "p95_ms": 63.4,
+    "requests_over_25ms": 262,
+    "worker_utilization": 0.67,
+    "padded_tokens": 0
+  },
+  "batch_4_wait_2ms": {
+    "mean_ms": 6.42,
+    "p95_ms": 10.99,
+    "requests_over_25ms": 0,
+    "worker_utilization": 0.483,
+    "padded_tokens": 18512
+  },
+  "batch_8_wait_6ms": {
+    "mean_ms": 9.07,
+    "p95_ms": 12.35,
+    "requests_over_25ms": 0,
+    "worker_utilization": 0.373,
+    "padded_tokens": 30400
+  }
+}
